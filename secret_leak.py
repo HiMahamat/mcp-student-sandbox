@@ -1,3 +1,5 @@
-AWS_SECRET_KEY = "AKIA_FAKE_KEY_123456789_STUDENT_TEST"
+import os
+AWS_SECRET_KEY = os.getenv("AWS_SECRET_KEY", "GUVENLI_VARSAYILAN_ANAHTAR")
+
 def connect():
-    print(f"Connecting with: {AWS_SECRET_KEY}")
+    print("Bağlantı güvenli yöntemlerle başlatılıyor...")
